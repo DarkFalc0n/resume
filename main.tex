@@ -84,11 +84,15 @@
     \large\textbf{#1} $|$ \small\textit{#2} $|$ #3
 }
 
-\renewcommand{\labelitemii}{$\circ$}
+% One bullet style at every list level, so nested and top-level lists match
+\newcommand{\resumeBullet}{$\bullet$}
+\renewcommand{\labelitemi}{\resumeBullet}
+\renewcommand{\labelitemii}{\resumeBullet}
+\renewcommand{\labelitemiii}{\resumeBullet}
 
 \newcommand{\resumeSubHeadingListStart}[1][]{\begin{itemize}[leftmargin=0pt, label={}, #1]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[label=\resumeBullet]}
 \newcommand{\resumeItemListEnd}{\end{itemize}}
 
 %----------PRIVATE DETAILS LOAD-------------
